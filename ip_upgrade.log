@@ -1,0 +1,16 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Fri Apr  3 13:21:59 2026
+| Host         : Admin-PC running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a100tfgg484-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'pll_nes'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of pll_nes (xilinx.com:ip:clk_wiz:6.0) from (Rev. 3) to (Rev. 11)
+

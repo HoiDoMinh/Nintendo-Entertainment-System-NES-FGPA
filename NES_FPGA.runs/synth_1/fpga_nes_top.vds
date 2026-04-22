@@ -1,0 +1,779 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Wed Apr 15 09:25:15 2026
+# Process ID: 11144
+# Current directory: D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/synth_1
+# Command line: vivado.exe -log fpga_nes_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fpga_nes_top.tcl
+# Log file: D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/synth_1/fpga_nes_top.vds
+# Journal file: D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/synth_1\vivado.jou
+# Running On: Admin-PC, OS: Windows, CPU Frequency: 2304 MHz, CPU Physical cores: 8, Host memory: 34085 MB
+#-----------------------------------------------------------
+source fpga_nes_top.tcl -notrace
+create_project: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 382.031 ; gain = 66.609
+Command: synth_design -top fpga_nes_top -part xc7a100tfgg484-2
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tfgg484-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 11176
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+INFO: [Synth 8-11241] undeclared symbol 'zero_adl0', assumed default net type 'wire' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:2034]
+INFO: [Synth 8-11241] undeclared symbol 'zero_adl1', assumed default net type 'wire' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:2035]
+INFO: [Synth 8-11241] undeclared symbol 'zero_adl2', assumed default net type 'wire' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:2036]
+CRITICAL WARNING: [Synth 8-9873] overwriting previous definition of module 'uart_baud_clk' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_baud_clk.v:58]
+INFO: [Synth 8-9937] previous definition of design element 'uart_baud_clk' is here [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_baud_clk.v:58]
+CRITICAL WARNING: [Synth 8-9873] overwriting previous definition of module 'uart_rx' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_rx.v:173]
+INFO: [Synth 8-9937] previous definition of design element 'uart_rx' is here [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_rx.v:173]
+CRITICAL WARNING: [Synth 8-9873] overwriting previous definition of module 'uart_tx' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_tx.v:178]
+INFO: [Synth 8-9937] previous definition of design element 'uart_tx' is here [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_tx.v:178]
+CRITICAL WARNING: [Synth 8-9873] overwriting previous definition of module 'fifo' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/../fifo/fifo.v:110]
+INFO: [Synth 8-9937] previous definition of design element 'fifo' is here [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/../fifo/fifo.v:110]
+WARNING: [Synth 8-11065] parameter 'CLKS_PER_BIT' becomes localparam in 'uart_rx_new' with formal parameter declaration list [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/uart_rx_new.v:14]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1224.430 ; gain = 413.027
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'fpga_nes_top' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/fpga_nes_top.v:8]
+INFO: [Synth 8-6157] synthesizing module 'pll_nes' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/synth_1/.Xil/Vivado-11144-Admin-PC/realtime/pll_nes_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'pll_nes' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/synth_1/.Xil/Vivado-11144-Admin-PC/realtime/pll_nes_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'sync_reset' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/sync_reset.v:7]
+	Parameter N bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'sync_reset' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/sync_reset.v:7]
+INFO: [Synth 8-6157] synthesizing module 'button_debounce' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/button_debounce.v:3]
+	Parameter CLOCK_SYS bound to: 100000000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'button_debounce' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/button_debounce.v:3]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx_new' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/uart_rx_new.v:4]
+	Parameter CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter BAUD_RATE bound to: 115200 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx_new' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/uart_rx_new.v:4]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/fpga_nes_top.v:102]
+INFO: [Synth 8-6157] synthesizing module 'nes_top' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/nes_top.v:28]
+INFO: [Synth 8-6157] synthesizing module 'rp2a03' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/rp2a03.v:29]
+INFO: [Synth 8-6157] synthesizing module 'cpu' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:28]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:539]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:977]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:1198]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:1470]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:1671]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:1844]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:1973]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:1947]
+INFO: [Synth 8-6155] done synthesizing module 'cpu' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/cpu.v:28]
+INFO: [Synth 8-6157] synthesizing module 'apu' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu.v:28]
+INFO: [Synth 8-6157] synthesizing module 'apu_div' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+	Parameter PERIOD_BITS bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'apu_div' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+INFO: [Synth 8-6157] synthesizing module 'apu_frame_counter' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_frame_counter.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'apu_frame_counter' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_frame_counter.v:28]
+INFO: [Synth 8-6157] synthesizing module 'apu_pulse' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_pulse.v:28]
+	Parameter CHANNEL bound to: 1'b0 
+INFO: [Synth 8-6157] synthesizing module 'apu_envelope_generator' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_envelope_generator.v:30]
+INFO: [Synth 8-6157] synthesizing module 'apu_div__parameterized0' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+	Parameter PERIOD_BITS bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'apu_div__parameterized0' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+INFO: [Synth 8-6155] done synthesizing module 'apu_envelope_generator' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_envelope_generator.v:30]
+INFO: [Synth 8-6157] synthesizing module 'apu_div__parameterized1' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+	Parameter PERIOD_BITS bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'apu_div__parameterized1' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+INFO: [Synth 8-6157] synthesizing module 'apu_div__parameterized2' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+	Parameter PERIOD_BITS bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'apu_div__parameterized2' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+INFO: [Synth 8-6157] synthesizing module 'apu_length_counter' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_length_counter.v:30]
+INFO: [Synth 8-6155] done synthesizing module 'apu_length_counter' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_length_counter.v:30]
+INFO: [Synth 8-6155] done synthesizing module 'apu_pulse' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_pulse.v:28]
+INFO: [Synth 8-6157] synthesizing module 'apu_pulse__parameterized0' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_pulse.v:28]
+	Parameter CHANNEL bound to: 1'b1 
+INFO: [Synth 8-6155] done synthesizing module 'apu_pulse__parameterized0' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_pulse.v:28]
+INFO: [Synth 8-6157] synthesizing module 'apu_triangle' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_triangle.v:28]
+INFO: [Synth 8-6157] synthesizing module 'apu_div__parameterized3' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+	Parameter PERIOD_BITS bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'apu_div__parameterized3' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_div.v:34]
+INFO: [Synth 8-6155] done synthesizing module 'apu_triangle' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_triangle.v:28]
+INFO: [Synth 8-6157] synthesizing module 'apu_noise' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_noise.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'apu_noise' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_noise.v:28]
+INFO: [Synth 8-6157] synthesizing module 'apu_mixer' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_mixer.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'apu_mixer' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu_mixer.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'apu' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/apu/apu.v:28]
+INFO: [Synth 8-6157] synthesizing module 'jp' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/jp.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'jp' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/jp.v:28]
+INFO: [Synth 8-6157] synthesizing module 'sprdma' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/sprdma.v:28]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/sprdma.v:95]
+INFO: [Synth 8-6155] done synthesizing module 'sprdma' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/sprdma.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'rp2a03' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cpu/rp2a03.v:29]
+INFO: [Synth 8-6157] synthesizing module 'cart' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cart/cart.v:100]
+INFO: [Synth 8-6157] synthesizing module 'single_port_ram_sync' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/block_ram/block_ram.v:45]
+	Parameter ADDR_WIDTH bound to: 15 - type: integer 
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter INIT_FILE bound to: D:/DATA/VBtech/PROJECT/file_game/mario_bro/prg.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'D:/DATA/VBtech/PROJECT/file_game/mario_bro/prg.mem' is read successfully [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/block_ram/block_ram.v:64]
+INFO: [Synth 8-6155] done synthesizing module 'single_port_ram_sync' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/block_ram/block_ram.v:45]
+INFO: [Synth 8-6157] synthesizing module 'single_port_ram_sync__parameterized0' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/block_ram/block_ram.v:45]
+	Parameter ADDR_WIDTH bound to: 13 - type: integer 
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+	Parameter INIT_FILE bound to: D:/DATA/VBtech/PROJECT/file_game/mario_bro/chr.mem - type: string 
+INFO: [Synth 8-3876] $readmem data file 'D:/DATA/VBtech/PROJECT/file_game/mario_bro/chr.mem' is read successfully [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/block_ram/block_ram.v:64]
+INFO: [Synth 8-6155] done synthesizing module 'single_port_ram_sync__parameterized0' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/block_ram/block_ram.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'cart' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cart/cart.v:100]
+INFO: [Synth 8-6157] synthesizing module 'wram' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/wram.v:28]
+INFO: [Synth 8-6157] synthesizing module 'single_port_ram_sync__parameterized1' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/block_ram/block_ram.v:45]
+	Parameter ADDR_WIDTH bound to: 11 - type: integer 
+	Parameter DATA_WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'single_port_ram_sync__parameterized1' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/block_ram/block_ram.v:45]
+INFO: [Synth 8-6155] done synthesizing module 'wram' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/wram.v:28]
+INFO: [Synth 8-6157] synthesizing module 'vram' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/vram.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'vram' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/vram.v:28]
+INFO: [Synth 8-6157] synthesizing module 'ppu' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu.v:28]
+INFO: [Synth 8-6157] synthesizing module 'ppu_vga' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_vga.v:28]
+INFO: [Synth 8-6157] synthesizing module 'vga_sync' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/vga_sync/vga_sync.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'vga_sync' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/vga_sync/vga_sync.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'ppu_vga' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_vga.v:28]
+INFO: [Synth 8-6157] synthesizing module 'ppu_ri' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_ri.v:28]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_ri.v:223]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_ri.v:245]
+INFO: [Synth 8-6155] done synthesizing module 'ppu_ri' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_ri.v:28]
+INFO: [Synth 8-6157] synthesizing module 'ppu_bg' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_bg.v:28]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_bg.v:290]
+INFO: [Synth 8-6155] done synthesizing module 'ppu_bg' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_bg.v:28]
+INFO: [Synth 8-6157] synthesizing module 'ppu_spr' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_spr.v:28]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_spr.v:270]
+INFO: [Synth 8-6155] done synthesizing module 'ppu_spr' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu_spr.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'ppu' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/ppu/ppu.v:28]
+INFO: [Synth 8-6157] synthesizing module 'hci' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/hci/hci.v:29]
+INFO: [Synth 8-6157] synthesizing module 'uart' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart.v:35]
+	Parameter SYS_CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter BAUD_RATE bound to: 38400 - type: integer 
+	Parameter DATA_BITS bound to: 8 - type: integer 
+	Parameter STOP_BITS bound to: 1 - type: integer 
+	Parameter PARITY_MODE bound to: 1 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'uart_baud_clk' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_baud_clk.v:29]
+	Parameter SYS_CLK_FREQ bound to: 100000000 - type: integer 
+	Parameter BAUD bound to: 38400 - type: integer 
+	Parameter BAUD_CLK_OVERSAMPLE_RATE bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'uart_baud_clk' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_baud_clk.v:29]
+INFO: [Synth 8-6157] synthesizing module 'uart_rx' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_rx.v:28]
+	Parameter DATA_BITS bound to: 8 - type: integer 
+	Parameter STOP_BITS bound to: 1 - type: integer 
+	Parameter PARITY_MODE bound to: 1 - type: integer 
+	Parameter BAUD_CLK_OVERSAMPLE_RATE bound to: 16 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_rx.v:101]
+INFO: [Synth 8-6155] done synthesizing module 'uart_rx' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_rx.v:28]
+INFO: [Synth 8-6157] synthesizing module 'uart_tx' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_tx.v:28]
+	Parameter DATA_BITS bound to: 8 - type: integer 
+	Parameter STOP_BITS bound to: 1 - type: integer 
+	Parameter PARITY_MODE bound to: 1 - type: integer 
+	Parameter BAUD_CLK_OVERSAMPLE_RATE bound to: 16 - type: integer 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_tx.v:101]
+INFO: [Synth 8-6155] done synthesizing module 'uart_tx' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart_tx.v:28]
+INFO: [Synth 8-6157] synthesizing module 'fifo' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/fifo/fifo.v:28]
+	Parameter DATA_BITS bound to: 8 - type: integer 
+	Parameter ADDR_BITS bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'fifo' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/fifo/fifo.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'uart' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/cmn/uart/uart.v:35]
+INFO: [Synth 8-155] case statement is not full and has no default [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/hci/hci.v:187]
+INFO: [Synth 8-6155] done synthesizing module 'hci' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/hci/hci.v:29]
+INFO: [Synth 8-6155] done synthesizing module 'nes_top' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/nes_top.v:28]
+INFO: [Synth 8-6157] synthesizing module 'PCM5102' [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/PCM5102.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'PCM5102' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/PCM5102.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'fpga_nes_top' (0#1) [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/fpga_nes_top.v:8]
+WARNING: [Synth 8-7137] Register rx_shift_reg in module uart_rx_new has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/sources_1/new/uart_rx_new.v:67]
+WARNING: [Synth 8-3917] design fpga_nes_top has port vga_en driven by constant 1
+WARNING: [Synth 8-7129] Port vram_a_in[7] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[6] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[5] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[4] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[3] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[2] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[1] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[0] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[39] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[38] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[37] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[36] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[35] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[34] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[33] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[32] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[31] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[30] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[29] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[28] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[27] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[26] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[25] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[24] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[23] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[22] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[21] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[20] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[19] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[18] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[17] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[16] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[15] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[14] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[13] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[12] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[11] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[10] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[9] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[8] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[7] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[6] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[5] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[4] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[3] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[2] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[1] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_in[0] in module cart is either unconnected or has no load
+WARNING: [Synth 8-7129] Port cfg_upd_in in module cart is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1429.637 ; gain = 618.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1429.637 ; gain = 618.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1429.637 ; gain = 618.234
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.070 . Memory (MB): peak = 1429.637 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.gen/sources_1/ip/pll_nes/pll_nes/pll_nes_in_context.xdc] for cell 'pll_inst'
+Finished Parsing XDC File [d:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.gen/sources_1/ip/pll_nes/pll_nes/pll_nes_in_context.xdc] for cell 'pll_inst'
+Parsing XDC File [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/constrs_1/new/NES.xdc]
+WARNING: [Constraints 18-619] A clock with name 'sys_clk_p' already exists, overwriting the previous clock with the same name. [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/constrs_1/new/NES.xdc:5]
+Finished Parsing XDC File [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/constrs_1/new/NES.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.srcs/constrs_1/new/NES.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/fpga_nes_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/fpga_nes_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1511.328 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1511.328 ; gain = 0.000
+INFO: [Synth 8-11241] undeclared symbol 'REGCCE', assumed default net type 'wire' [C:/Xilinx/Vivado/2022.2/data/verilog/src/unimacro/BRAM_SINGLE_MACRO.v:2170]
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1511.328 ; gain = 699.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tfgg484-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1511.328 ; gain = 699.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clk_n. (constraint file  d:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.gen/sources_1/ip/pll_nes/pll_nes/pll_nes_in_context.xdc, line 4).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clk_n. (constraint file  d:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.gen/sources_1/ip/pll_nes/pll_nes/pll_nes_in_context.xdc, line 5).
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clk_p. (constraint file  d:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.gen/sources_1/ip/pll_nes/pll_nes/pll_nes_in_context.xdc, line 6).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clk_p. (constraint file  d:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.gen/sources_1/ip/pll_nes/pll_nes/pll_nes_in_context.xdc, line 7).
+Applied set_property KEEP_HIERARCHY = SOFT for pll_inst. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 1511.328 ; gain = 699.926
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'uart_rx_new'
+INFO: [Synth 8-802] inferred FSM for state register 'q_state_reg' in module 'sprdma'
+INFO: [Synth 8-802] inferred FSM for state register 'q_cnt_reg' in module 'sprdma'
+INFO: [Synth 8-802] inferred FSM for state register 'q_state_reg' in module 'uart_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'q_state_reg' in module 'uart_tx'
+INFO: [Synth 8-802] inferred FSM for state register 'q_state_reg' in module 'hci'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               00 |                               00
+                   START |                               01 |                               01
+                    DATA |                               10 |                               10
+                    STOP |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'uart_rx_new'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                               00
+                 iSTATE0 |                              010 |                               01
+                 iSTATE1 |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'q_cnt_reg' using encoding 'one-hot' in module 'sprdma'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 iSTATE0 |                              001 |                               00
+                 iSTATE1 |                              010 |                               01
+                  iSTATE |                              100 |                               10
+*
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'q_state_reg' using encoding 'one-hot' in module 'sprdma'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                  S_IDLE |                            00001 |                            00001
+                 S_START |                            00010 |                            00010
+                  S_DATA |                            00100 |                            00100
+                S_PARITY |                            01000 |                            01000
+                  S_STOP |                            10000 |                            10000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'q_state_reg' in module 'uart_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+                  S_IDLE |                            00001 |                            00001
+                 S_START |                            00010 |                            00010
+                  S_DATA |                            00100 |                            00100
+                S_PARITY |                            01000 |                            01000
+                  S_STOP |                            10000 |                            10000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3898] No Re-encoding of one hot register 'q_state_reg' in module 'uart_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                S_DECODE |                            00000 |                            00001
+            S_ECHO_STG_0 |                            00001 |                            00010
+            S_ECHO_STG_1 |                            00010 |                            00011
+      S_CPU_MEM_RD_STG_0 |                            00011 |                            00100
+      S_CPU_MEM_RD_STG_1 |                            00100 |                            00101
+      S_CPU_MEM_WR_STG_0 |                            00101 |                            00110
+      S_CPU_MEM_WR_STG_1 |                            00110 |                            00111
+            S_CPU_REG_RD |                            00111 |                            01000
+      S_CPU_REG_WR_STG_0 |                            01000 |                            01001
+      S_CPU_REG_WR_STG_1 |                            01001 |                            01010
+        S_QUERY_ERR_CODE |                            01010 |                            01011
+      S_PPU_MEM_RD_STG_0 |                            01011 |                            01100
+      S_PPU_MEM_RD_STG_1 |                            01100 |                            01101
+      S_PPU_MEM_WR_STG_0 |                            01101 |                            01110
+      S_PPU_MEM_WR_STG_1 |                            01110 |                            01111
+           S_PPU_DISABLE |                            01111 |                            10000
+    S_CART_SET_CFG_STG_0 |                            10000 |                            10001
+    S_CART_SET_CFG_STG_1 |                            10001 |                            10010
+              S_DISABLED |                            10010 |                            00000
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'q_state_reg' using encoding 'sequential' in module 'hci'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1511.328 ; gain = 699.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   17 Bit       Adders := 1     
+	   2 Input   16 Bit       Adders := 4     
+	   2 Input   15 Bit       Adders := 2     
+	   2 Input   14 Bit       Adders := 1     
+	   3 Input   12 Bit       Adders := 2     
+	   2 Input   11 Bit       Adders := 1     
+	   2 Input   10 Bit       Adders := 6     
+	   3 Input    9 Bit       Adders := 2     
+	   2 Input    9 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 6     
+	   2 Input    7 Bit       Adders := 1     
+	   3 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 5     
+	   2 Input    5 Bit       Adders := 4     
+	   2 Input    4 Bit       Adders := 9     
+	   2 Input    3 Bit       Adders := 13    
+	   3 Input    3 Bit       Adders := 4     
+	   2 Input    2 Bit       Adders := 1     
+	   2 Input    1 Bit       Adders := 1     
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   4 Input      1 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---XORs : 
+	                8 Bit    Wide XORs := 2     
++---Registers : 
+	               40 Bit    Registers := 1     
+	               28 Bit    Registers := 8     
+	               17 Bit    Registers := 1     
+	               16 Bit    Registers := 8     
+	               15 Bit    Registers := 3     
+	               14 Bit    Registers := 1     
+	               13 Bit    Registers := 1     
+	               11 Bit    Registers := 7     
+	               10 Bit    Registers := 2     
+	                9 Bit    Registers := 5     
+	                8 Bit    Registers := 57    
+	                7 Bit    Registers := 1     
+	                6 Bit    Registers := 38    
+	                5 Bit    Registers := 7     
+	                4 Bit    Registers := 9     
+	                3 Bit    Registers := 11    
+	                2 Bit    Registers := 11    
+	                1 Bit    Registers := 97    
++---RAMs : 
+	             256K Bit	(32768 X 8 bit)          RAMs := 1     
+	              64K Bit	(8192 X 8 bit)          RAMs := 1     
+	              16K Bit	(2048 X 8 bit)          RAMs := 2     
+	              200 Bit	(8 X 25 bit)          RAMs := 1     
+	               64 Bit	(8 X 8 bit)          RAMs := 2     
++---Muxes : 
+	   2 Input   28 Bit        Muxes := 1     
+	   4 Input   28 Bit        Muxes := 1     
+	   2 Input   17 Bit        Muxes := 4     
+	   3 Input   17 Bit        Muxes := 1     
+	  19 Input   17 Bit        Muxes := 2     
+	   2 Input   16 Bit        Muxes := 16    
+	   3 Input   16 Bit        Muxes := 2     
+	   7 Input   16 Bit        Muxes := 1     
+	  19 Input   16 Bit        Muxes := 2     
+	   2 Input   15 Bit        Muxes := 5     
+	   2 Input   14 Bit        Muxes := 5     
+	   4 Input   14 Bit        Muxes := 1     
+	   6 Input   14 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 2     
+	   2 Input   11 Bit        Muxes := 10    
+	   3 Input   11 Bit        Muxes := 1     
+	  17 Input   11 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 1     
+	   4 Input    9 Bit        Muxes := 2     
+	   2 Input    9 Bit        Muxes := 8     
+	   3 Input    9 Bit        Muxes := 1     
+	   5 Input    9 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 5     
+	   2 Input    8 Bit        Muxes := 76    
+	   3 Input    8 Bit        Muxes := 3     
+	   8 Input    8 Bit        Muxes := 3     
+	   6 Input    8 Bit        Muxes := 1     
+	  19 Input    8 Bit        Muxes := 3     
+	   2 Input    7 Bit        Muxes := 2     
+	   3 Input    7 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 3     
+	   4 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 15    
+	   9 Input    5 Bit        Muxes := 1     
+	   8 Input    5 Bit        Muxes := 2     
+	   6 Input    5 Bit        Muxes := 2     
+	  19 Input    5 Bit        Muxes := 1     
+	  14 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 34    
+	   6 Input    4 Bit        Muxes := 2     
+	  19 Input    4 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 6     
+	   4 Input    3 Bit        Muxes := 2     
+	   5 Input    3 Bit        Muxes := 1     
+	   3 Input    3 Bit        Muxes := 3     
+	   6 Input    3 Bit        Muxes := 3     
+	   8 Input    3 Bit        Muxes := 1     
+	   7 Input    3 Bit        Muxes := 1     
+	  19 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 2     
+	   2 Input    2 Bit        Muxes := 3     
+	   3 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 256   
+	   4 Input    1 Bit        Muxes := 22    
+	  48 Input    1 Bit        Muxes := 12    
+	  46 Input    1 Bit        Muxes := 17    
+	  44 Input    1 Bit        Muxes := 26    
+	  45 Input    1 Bit        Muxes := 19    
+	  38 Input    1 Bit        Muxes := 25    
+	  32 Input    1 Bit        Muxes := 32    
+	  21 Input    1 Bit        Muxes := 2     
+	   6 Input    1 Bit        Muxes := 21    
+	  50 Input    1 Bit        Muxes := 4     
+	  20 Input    1 Bit        Muxes := 19    
+	   8 Input    1 Bit        Muxes := 20    
+	  43 Input    1 Bit        Muxes := 3     
+	  42 Input    1 Bit        Muxes := 5     
+	  51 Input    1 Bit        Muxes := 1     
+	   9 Input    1 Bit        Muxes := 4     
+	  49 Input    1 Bit        Muxes := 6     
+	   5 Input    1 Bit        Muxes := 2     
+	   3 Input    1 Bit        Muxes := 13    
+	   7 Input    1 Bit        Muxes := 4     
+	  12 Input    1 Bit        Muxes := 1     
+	  14 Input    1 Bit        Muxes := 3     
+	  19 Input    1 Bit        Muxes := 10    
+	  33 Input    1 Bit        Muxes := 16    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-3917] design fpga_nes_top has port vga_en driven by constant 1
+WARNING: [Synth 8-7129] Port vram_a_in[7] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[6] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[5] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[4] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[3] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[2] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[1] in module ppu_ri is either unconnected or has no load
+WARNING: [Synth 8-7129] Port vram_a_in[0] in module ppu_ri is either unconnected or has no load
+RAM Pipeline Warning: Read Address Register Found For RAM cart_blk/prgrom_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM cart_blk/prgrom_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM cart_blk/chrrom_pat_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM cart_blk/chrrom_pat_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM wram_blk/wram_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM wram_blk/wram_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM vram_blk/vram_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM vram_blk/vram_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM cart_blk/prgrom_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM cart_blk/chrrom_pat_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM wram_blk/wram_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+RAM Pipeline Warning: Read Address Register Found For RAM vram_blk/vram_bram/ram_reg. We will not be able to pipeline it. This may degrade performance. 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:42 ; elapsed = 00:00:44 . Memory (MB): peak = 1511.328 ; gain = 699.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-------------------+-----------------------------------------------------------+---------------+----------------+
+|Module Name        | RTL Object                                                | Depth x Width | Implemented As | 
++-------------------+-----------------------------------------------------------+---------------+----------------+
+|cpu                | alusum_to_abl                                             | 256x1         | LUT            | 
+|cpu                | load_prg_byte                                             | 256x1         | LUT            | 
+|cpu                | load_prg_byte                                             | 256x1         | LUT            | 
+|cpu                | load_prg_byte                                             | 256x1         | LUT            | 
+|cpu                | load_prg_byte                                             | 256x1         | LUT            | 
+|apu_length_counter | d_length                                                  | 32x8          | LUT            | 
+|apu_mixer          | tnd_out                                                   | 128x6         | LUT            | 
+|ppu_vga            | d_rgb                                                     | 64x8          | LUT            | 
+|cpu                | alusum_to_abl                                             | 256x1         | LUT            | 
+|cpu                | load_prg_byte                                             | 256x1         | LUT            | 
+|cpu                | load_prg_byte                                             | 256x1         | LUT            | 
+|cpu                | load_prg_byte                                             | 256x1         | LUT            | 
+|cpu                | load_prg_byte                                             | 256x1         | LUT            | 
+|ppu_vga            | d_rgb                                                     | 64x8          | LUT            | 
+|nes_top            | rp2a03_blk/apu_blk/apu_pulse0_blk/length_counter/d_length | 32x8          | LUT            | 
+|nes_top            | rp2a03_blk/apu_blk/apu_mixer_blk/tnd_out                  | 128x6         | LUT            | 
+|nes_top            | rp2a03_blk/apu_blk/apu_mixer_blk/audio_out1               | 32x5          | LUT            | 
++-------------------+-----------------------------------------------------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|nes_inst    | cart_blk/prgrom_bram/ram_reg     | 32 K x 8(WRITE_FIRST)  | W | R |                        |   |   | Port A           | 0      | 8      | 
+|nes_inst    | cart_blk/chrrom_pat_bram/ram_reg | 8 K x 8(WRITE_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 
+|nes_inst    | wram_blk/wram_bram/ram_reg       | 2 K x 8(WRITE_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 
+|nes_inst    | vram_blk/vram_bram/ram_reg       | 2 K x 8(WRITE_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 
++------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++-----------------+----------------------------------------+-----------+----------------------+-----------------------------+
+|Module Name      | RTL Object                             | Inference | Size (Depth x Width) | Primitives                  | 
++-----------------+----------------------------------------+-----------+----------------------+-----------------------------+
+|nes_inst/ppu_blk | ppu_spr_blk/m_oam_reg                  | Implied   | 256 x 8              | RAM128X1D x 16 RAM64M x 36  | 
+|nes_inst/ppu_blk | ppu_spr_blk/m_stm_reg                  | Implied   | 8 x 25               | RAM32M x 5                  | 
+|nes_inst/hci_blk | uart_blk/uart_rx_fifo/q_data_array_reg | Implied   | 8 x 8                | RAM32M x 2                  | 
++-----------------+----------------------------------------+-----------+----------------------+-----------------------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-565] redefining clock 'sys_clk_p'
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:47 ; elapsed = 00:00:49 . Memory (MB): peak = 1511.328 ; gain = 699.926
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:54 ; elapsed = 00:00:55 . Memory (MB): peak = 1529.961 ; gain = 718.559
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|nes_inst    | cart_blk/prgrom_bram/ram_reg     | 32 K x 8(WRITE_FIRST)  | W | R |                        |   |   | Port A           | 0      | 8      | 
+|nes_inst    | cart_blk/chrrom_pat_bram/ram_reg | 8 K x 8(WRITE_FIRST)   | W | R |                        |   |   | Port A           | 0      | 2      | 
+|nes_inst    | wram_blk/wram_bram/ram_reg       | 2 K x 8(WRITE_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 
+|nes_inst    | vram_blk/vram_bram/ram_reg       | 2 K x 8(WRITE_FIRST)   | W | R |                        |   |   | Port A           | 1      | 0      | 
++------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++-----------------+----------------------------------------+-----------+----------------------+-----------------------------+
+|Module Name      | RTL Object                             | Inference | Size (Depth x Width) | Primitives                  | 
++-----------------+----------------------------------------+-----------+----------------------+-----------------------------+
+|nes_inst/ppu_blk | ppu_spr_blk/m_oam_reg                  | Implied   | 256 x 8              | RAM128X1D x 16 RAM64M x 36  | 
+|nes_inst/ppu_blk | ppu_spr_blk/m_stm_reg                  | Implied   | 8 x 25               | RAM32M x 5                  | 
+|nes_inst/hci_blk | uart_blk/uart_rx_fifo/q_data_array_reg | Implied   | 8 x 8                | RAM32M x 2                  | 
++-----------------+----------------------------------------+-----------+----------------------+-----------------------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/prgrom_bram/ram_reg_0_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/prgrom_bram/ram_reg_0_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/prgrom_bram/ram_reg_0_2 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/prgrom_bram/ram_reg_0_3 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/prgrom_bram/ram_reg_0_4 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/prgrom_bram/ram_reg_0_5 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/prgrom_bram/ram_reg_0_6 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/prgrom_bram/ram_reg_0_7 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/chrrom_pat_bram/ram_reg_0 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/cart_blk/chrrom_pat_bram/ram_reg_1 (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/wram_blk/wram_bram/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance nes_inst/vram_blk/vram_bram/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:55 ; elapsed = 00:00:57 . Memory (MB): peak = 1548.062 ; gain = 736.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 1548.062 ; gain = 736.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 1548.062 ; gain = 736.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 1548.062 ; gain = 736.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 1548.062 ; gain = 736.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 1548.062 ; gain = 736.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 1548.062 ; gain = 736.660
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++-------------+---------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name  | RTL Name                                                | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++-------------+---------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|fpga_nes_top | nes_inst/rp2a03_blk/apu_blk/apu_noise_blk/q_lfsr_reg[6] | 9      | 1     | YES          | NO                 | YES               | 1      | 0       | 
+|fpga_nes_top | nes_inst/rp2a03_blk/apu_blk/apu_noise_blk/q_lfsr_reg[1] | 5      | 1     | YES          | NO                 | YES               | 1      | 0       | 
++-------------+---------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |pll_nes       |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |pll_nes   |     1|
+|2     |CARRY4    |    64|
+|3     |LUT1      |    40|
+|4     |LUT2      |   232|
+|5     |LUT3      |   411|
+|6     |LUT4      |   336|
+|7     |LUT5      |   493|
+|8     |LUT6      |   953|
+|9     |MUXF7     |    28|
+|10    |RAM128X1D |    16|
+|11    |RAM32M    |     5|
+|12    |RAM32X1D  |     3|
+|13    |RAM64M    |    36|
+|14    |RAMB18E1  |     2|
+|15    |RAMB36E1  |    10|
+|25    |SRL16E    |     2|
+|26    |FDCE      |    76|
+|27    |FDPE      |     4|
+|28    |FDRE      |  1250|
+|29    |FDSE      |    92|
+|30    |IBUF      |     2|
+|31    |OBUF      |    31|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 1548.062 ; gain = 736.660
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 11 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:49 ; elapsed = 00:00:59 . Memory (MB): peak = 1548.062 ; gain = 654.969
+Synthesis Optimization Complete : Time (s): cpu = 00:00:59 ; elapsed = 00:01:01 . Memory (MB): peak = 1548.062 ; gain = 736.660
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.042 . Memory (MB): peak = 1550.918 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 164 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1556.578 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 60 instances were transformed.
+  RAM128X1D => RAM128X1D (MUXF7(x2), RAMD64E(x4)): 16 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 5 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 3 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 36 instances
+
+Synth Design complete, checksum: 80006223
+INFO: [Common 17-83] Releasing license: Synthesis
+153 Infos, 64 Warnings, 4 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:05 ; elapsed = 00:01:12 . Memory (MB): peak = 1556.578 ; gain = 1142.059
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+INFO: [Common 17-1381] The checkpoint 'D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/synth_1/fpga_nes_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file fpga_nes_top_utilization_synth.rpt -pb fpga_nes_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Apr 15 09:26:40 2026...

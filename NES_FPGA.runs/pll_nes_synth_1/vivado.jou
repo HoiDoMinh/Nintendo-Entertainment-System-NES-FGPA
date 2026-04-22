@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Fri Apr  3 13:26:52 2026
+# Process ID: 19996
+# Current directory: D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/pll_nes_synth_1
+# Command line: vivado.exe -log pll_nes.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source pll_nes.tcl
+# Log file: D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/pll_nes_synth_1/pll_nes.vds
+# Journal file: D:/DATA/VBtech/PROJECT/NES_FPGA/NES_FPGA/NES_FPGA.runs/pll_nes_synth_1\vivado.jou
+# Running On: Admin-PC, OS: Windows, CPU Frequency: 2304 MHz, CPU Physical cores: 8, Host memory: 34085 MB
+#-----------------------------------------------------------
+source pll_nes.tcl -notrace

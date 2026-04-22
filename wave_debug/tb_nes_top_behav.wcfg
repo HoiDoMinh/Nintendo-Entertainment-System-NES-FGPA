@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_pcm5102_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_pcm5102" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="39,520.563 ns"></ZoomStartTime>
+      <ZoomEndTime time="45,870.564 ns"></ZoomEndTime>
+      <Cursor1Time time="67,697.706 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="208"></NameColumnWidth>
+      <ValueColumnWidth column_width="94"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="18" />
+   <wvobject fp_name="group208" type="group">
+      <obj_property name="label">RP2A03</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group223" type="group">
+      <obj_property name="label">CART</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group230" type="group">
+      <obj_property name="label">WRAM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group239" type="group">
+      <obj_property name="label">VRAM</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group305" type="group">
+      <obj_property name="label">PPU</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group393" type="group">
+      <obj_property name="label">JOYPAD</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="group796" type="group">
+      <obj_property name="label">CPU</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/left" type="array">
+      <obj_property name="ElementShortName">left[15:0]</obj_property>
+      <obj_property name="ObjectShortName">left[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/right" type="array">
+      <obj_property name="ElementShortName">right[15:0]</obj_property>
+      <obj_property name="ObjectShortName">right[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/din" type="logic">
+      <obj_property name="ElementShortName">din</obj_property>
+      <obj_property name="ObjectShortName">din</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/bck" type="logic">
+      <obj_property name="ElementShortName">bck</obj_property>
+      <obj_property name="ObjectShortName">bck</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/lrck" type="logic">
+      <obj_property name="ElementShortName">lrck</obj_property>
+      <obj_property name="ObjectShortName">lrck</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/clk_div" type="array">
+      <obj_property name="ElementShortName">clk_div[4:0]</obj_property>
+      <obj_property name="ObjectShortName">clk_div[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/l_shift" type="array">
+      <obj_property name="ElementShortName">l_shift[15:0]</obj_property>
+      <obj_property name="ObjectShortName">l_shift[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/r_shift" type="array">
+      <obj_property name="ElementShortName">r_shift[15:0]</obj_property>
+      <obj_property name="ObjectShortName">r_shift[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/bit_cnt" type="array">
+      <obj_property name="ElementShortName">bit_cnt[4:0]</obj_property>
+      <obj_property name="ObjectShortName">bit_cnt[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_pcm5102/uut/DAC_CLK_DIV_BITS" type="array">
+      <obj_property name="ElementShortName">DAC_CLK_DIV_BITS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">DAC_CLK_DIV_BITS[31:0]</obj_property>
+   </wvobject>
+</wave_config>
